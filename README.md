@@ -26,5 +26,5 @@ I am developing protocol-level mechanisms for trustworthy multi-agent collaborat
 ## Links
 
 - ORCID: https://orcid.org/0009-0000-6659-2043
-- LinkedIn: add your LinkedIn link here
+- LinkedIn: www.linkedin.com/in/haoran-xu-2454b0336
 - Personal Website: https://hrxualbert.github.io
