@@ -26,15 +26,14 @@ When voters evaluate different subsets of proposals, how should the group choose
 
 [IEEE ICC Workshops · SecCPS 2026](https://doi.org/10.1109/ICCWorkshops63917.2026.11586390) · [Open manuscript](https://eprints.gla.ac.uk/388443/)
 
-## Research software
+## Things I’ve built
+
+**[L3 Research System](https://github.com/HrxuAlbert/L3-Research-System)** is a field guide to coordinating experiments, review and writing with one AI research partner. It includes a worked example and a local notebook for reusing lessons across projects.
+
+**[Suishi 岁时](https://github.com/HrxuAlbert/suishi)** calculates BaZi (Four Pillars) charts from a birth time. You can search classical Chinese texts, check quotations in context and compare different readings of the same chart.
 
 **[Work Planner](https://github.com/HrxuAlbert/Work-Planner)** is a local-first desktop app I built to schedule research tasks and keep a record of completed work. It uses Electron, React and TypeScript and stores the project history in SQLite.
 
 **[LLM API Demos](https://github.com/HrxuAlbert/LLM-API-demos)** includes a paper-metadata extractor that checks outputs from three model providers against one JSON schema, alongside runnable examples of tool calling and multi-agent coordination.
 
-## Side projects
-
-- [L3 Research System](https://github.com/HrxuAlbert/L3-Research-System) shows how one AI research partner can coordinate experiments, review and writing.
-- [Suishi 岁时](https://github.com/HrxuAlbert/suishi) builds BaZi (Four Pillars) charts and helps you trace readings to classical Chinese texts.
-
-[Licensing enquiries](mailto:hr.xu.albert@gmail.com?subject=Side%20project%20licensing)
+[Email me](mailto:hr.xu.albert@gmail.com?subject=Project%20licensing) about commercial use of L3 Research System or Suishi.
