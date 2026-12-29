@@ -31,3 +31,10 @@ When voters evaluate different subsets of proposals, how should the group choose
 **[Work Planner](https://github.com/HrxuAlbert/Work-Planner)** is a local-first desktop app I built to schedule research tasks and keep a record of completed work. It uses Electron, React and TypeScript and stores the project history in SQLite.
 
 **[LLM API Demos](https://github.com/HrxuAlbert/LLM-API-demos)** includes a paper-metadata extractor that checks outputs from three model providers against one JSON schema, alongside runnable examples of tool calling and multi-agent coordination.
+
+## Side projects
+
+- [L3 Research System](https://github.com/HrxuAlbert/L3-Research-System) shows how one AI research partner can coordinate experiments, review and writing.
+- [Suishi 岁时](https://github.com/HrxuAlbert/suishi) builds BaZi (Four Pillars) charts and helps you trace readings to classical Chinese texts.
+
+[Licensing enquiries](mailto:hr.xu.albert@gmail.com?subject=Side%20project%20licensing)
